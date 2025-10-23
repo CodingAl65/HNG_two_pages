@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me - HNG</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 text-gray-800 min-h-screen flex flex-col items-center justify-center p-6">
+
+  <main class="bg-white rounded-2xl shadow-lg p-8 max-w-md w-full space-y-6">
+    <header class="text-center">
+      <h1 class="text-2xl font-bold">Contact Me</h1>
+      <p class="text-gray-500">I’d love to hear from you!</p>
+    </header>
+
+    <form id="contactForm" novalidate class="space-y-4">
+
+      <div>
+        <label for="name" class="block font-semibold">Full Name</label>
+        <input type="text" id="name" data-testid="test-contact-name"
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+               aria-describedby="error-name" required />
+        <p id="error-name" data-testid="test-contact-error-name" class="text-red-600 text-sm hidden">Full name is required.</p>
+      </div>
+
+      <div>
+        <label for="email" class="block font-semibold">Email</label>
+        <input type="email" id="email" data-testid="test-contact-email"
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+               aria-describedby="error-email" required />
+        <p id="error-email" data-testid="test-contact-error-email" class="text-red-600 text-sm hidden">Enter a valid email address.</p>
+      </div>
+
+      <div>
+        <label for="subject" class="block font-semibold">Subject</label>
+        <input type="text" id="subject" data-testid="test-contact-subject"
+               class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+               aria-describedby="error-subject" required />
+        <p id="error-subject" data-testid="test-contact-error-subject" class="text-red-600 text-sm hidden">Subject is required.</p>
+      </div>
+
+      <div>
+        <label for="message" class="block font-semibold">Message</label>
+        <textarea id="message" data-testid="test-contact-message" rows="4"
+                  class="w-full border border-gray-300 rounded-lg p-2 focus:outline-none focus:ring-2 focus:ring-blue-400"
+                  aria-describedby="error-message" required></textarea>
+        <p id="error-message" data-testid="test-contact-error-message" class="text-red-600 text-sm hidden">Message must be at least 10 characters.</p>
+      </div>
+
+      <button type="submit" data-testid="test-contact-submit"
+              class="w-full bg-blue-600 text-white py-2 rounded-lg shadow hover:bg-blue-700 focus-visible:ring-2 focus-visible:ring-blue-400">
+        Submit
+      </button>
+
+      <p data-testid="test-contact-success"
+         id="successMessage"
+         class="text-green-600 font-medium text-center hidden">
+         ✅ Message sent successfully! Thank you.
+      </p>
+
+    </form>
+
+    <div class="text-center mt-4">
+      <a href="index.html" class="text-blue-600 hover:underline">← Back to About Me</a>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
